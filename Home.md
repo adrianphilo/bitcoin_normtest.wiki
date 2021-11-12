@@ -6,4 +6,5 @@ SE = \frac{\sigma}{\sqrt{n}}
 
 <img src="https://latex.codecogs.com/svg.latex?y%3Dx%5E2"/>
 
+
 <img src="https://latex.codecogs.com/gif.latex?O_t=\text { Onset event at time bin } t " /> 
